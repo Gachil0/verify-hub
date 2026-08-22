@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — Verify Hub</title>
+  <meta name="description" content="Log in to Verify Hub.">
+  <link rel="icon" href="images/logo/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container-wide nav-wrap">
+      <a class="logo" href="index.html"><img src="images/logo/logo.svg" width="32" height="32" alt=""><span>Verify Hub<small>Nigeria</small></span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu"><span class="hamburger"></span></label>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Find Services</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="how-to-gain.html">How to Gain</a></li>
+        <li><a href="become-provider.html">Become a Provider</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-sm" href="login.html">Login</a>
+        <a class="btn btn-primary btn-sm" href="signup.html">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="auth-shell">
+    <section class="auth-visual">
+      <p class="kicker" style="color:#7dcea0;">Find it. Verify it. Trust it.</p>
+      <h1>Welcome back</h1>
+      <p class="lead">Sign in to manage requests, saved providers, and reviews. This login is visual only.</p>
+    </section>
+    <section class="auth-form">
+      <div class="auth-card">
+        <h2>Login</h2>
+        <p class="muted">Use any demo details — nothing is authenticated.</p>
+        <form class="form-grid" action="dashboard.html" method="get">
+          <div class="field">
+            <label for="email">Email</label>
+            <input class="input" id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input class="input" id="password" name="password" type="password" placeholder="••••••••" autocomplete="current-password">
+          </div>
+          <button class="btn btn-primary btn-lg btn-block" type="submit">Login</button>
+          <p class="form-hint">Provider? Continue to the <a href="provider-dashboard.html">provider dashboard</a> after this screen. Admin preview: <a href="admin-dashboard.html">admin dashboard</a>.</p>
+          <p>No account? <a href="signup.html">Sign up</a></p>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

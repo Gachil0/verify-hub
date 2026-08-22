@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Locations — Verify Hub</title>
+  <meta name="description" content="Find Verify Hub service providers in all 36 Nigerian states and the FCT — not only Lagos.">
+  <link rel="icon" href="images/logo/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container-wide nav-wrap">
+      <a class="logo" href="index.html"><img src="images/logo/logo.svg" width="32" height="32" alt=""><span>Verify Hub<small>Nigeria</small></span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu"><span class="hamburger"></span></label>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Find Services</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="how-to-gain.html">How to Gain</a></li>
+        <li><a href="become-provider.html">Become a Provider</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-sm" href="login.html">Login</a>
+        <a class="btn btn-primary btn-sm" href="signup.html">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        <p class="kicker">All 36 states + FCT</p>
+        <h1>Service locations across Nigeria</h1>
+        <p class="lead">Verify Hub is built for the whole country — not only Lagos. Choose a state or city, then compare providers near you.</p>
+        <form class="search-panel" action="services.html" method="get" style="margin-top:1.5rem;">
+          <div class="field field-service">
+            <label class="visually-hidden" for="q">What service do you need?</label>
+            <input class="input" id="q" name="q" type="search" placeholder="What service do you need?">
+          </div>
+          <div class="field field-location">
+            <label class="visually-hidden" for="loc">State</label>
+            <select class="select" id="loc" name="location" data-nigeria-states data-placeholder="All 36 states + FCT"></select>
+          </div>
+          <button class="btn btn-accent btn-lg" type="submit">Find a Service</button>
+        </form>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <p class="states-note muted">Provider counts are demo placeholders. Every state below is searchable on Find Services.</p>
+
+        <div class="zone-head">
+          <h2>South West</h2>
+          <p class="muted">Including Lagos — and the rest of the zone</p>
+        </div>
+        <div class="grid-4">
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Lagos"><h3>Lagos</h3></a>
+            <p class="muted">Lagos State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Lekki%2C%20Lagos">Lekki</a>
+              <a class="chip" href="services.html?location=Ikeja%2C%20Lagos">Ikeja</a>
+              <a class="chip" href="services.html?location=Surulere%2C%20Lagos">Surulere</a>
+              <a class="chip" href="services.html?location=Yaba%2C%20Lagos">Yaba</a>
+              <a class="chip" href="services.html?location=Ikorodu%2C%20Lagos">Ikorodu</a>
+              <a class="chip" href="services.html?location=Badagry%2C%20Lagos">Badagry</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Oyo"><h3>Oyo</h3></a>
+            <p class="muted">Oyo State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Ibadan%2C%20Oyo">Ibadan</a>
+              <a class="chip" href="services.html?location=Ogbomosho%2C%20Oyo">Ogbomosho</a>
+              <a class="chip" href="services.html?location=Oyo%2C%20Oyo">Oyo town</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Ogun"><h3>Ogun</h3></a>
+            <p class="muted">Ogun State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Abeokuta%2C%20Ogun">Abeokuta</a>
+              <a class="chip" href="services.html?location=Sango%2C%20Ogun">Sango</a>
+              <a class="chip" href="services.html?location=Ijebu-Ode%2C%20Ogun">Ijebu-Ode</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Osun"><h3>Osun</h3></a>
+            <p class="muted">Osun State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Osogbo%2C%20Osun">Osogbo</a>
+              <a class="chip" href="services.html?location=Ile-Ife%2C%20Osun">Ile-Ife</a>
+              <a class="chip" href="services.html?location=Ilesa%2C%20Osun">Ilesa</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Ondo"><h3>Ondo</h3></a>
+            <p class="muted">Ondo State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Akure%2C%20Ondo">Akure</a>
+              <a class="chip" href="services.html?location=Ondo%2C%20Ondo">Ondo town</a>
+              <a class="chip" href="services.html?location=Owo%2C%20Ondo">Owo</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Ekiti"><h3>Ekiti</h3></a>
+            <p class="muted">Ekiti State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Ado-Ekiti%2C%20Ekiti">Ado-Ekiti</a>
+              <a class="chip" href="services.html?location=Ikere%2C%20Ekiti">Ikere</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="zone-head">
+          <h2>South East</h2>
+          <p class="muted">Abia · Anambra · Ebonyi · Enugu · Imo</p>
+        </div>
+        <div class="grid-4">
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Enugu"><h3>Enugu</h3></a>
+            <p class="muted">Enugu State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Enugu%2C%20Enugu">Enugu</a>
+              <a class="chip" href="services.html?location=Nsukka%2C%20Enugu">Nsukka</a>
+              <a class="chip" href="services.html?location=New%20Haven%2C%20Enugu">New Haven</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Anambra"><h3>Anambra</h3></a>
+            <p class="muted">Anambra State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Awka%2C%20Anambra">Awka</a>
+              <a class="chip" href="services.html?location=Onitsha%2C%20Anambra">Onitsha</a>
+              <a class="chip" href="services.html?location=Nnewi%2C%20Anambra">Nnewi</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Abia"><h3>Abia</h3></a>
+            <p class="muted">Abia State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Umuahia%2C%20Abia">Umuahia</a>
+              <a class="chip" href="services.html?location=Aba%2C%20Abia">Aba</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Imo"><h3>Imo</h3></a>
+            <p class="muted">Imo State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Owerri%2C%20Imo">Owerri</a>
+              <a class="chip" href="services.html?location=Orlu%2C%20Imo">Orlu</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Ebonyi"><h3>Ebonyi</h3></a>
+            <p class="muted">Ebonyi State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Abakaliki%2C%20Ebonyi">Abakaliki</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="zone-head">
+          <h2>South South</h2>
+          <p class="muted">Akwa Ibom · Bayelsa · Cross River · Delta · Edo · Rivers</p>
+        </div>
+        <div class="grid-4">
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Rivers"><h3>Rivers</h3></a>
+            <p class="muted">Rivers State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Port%20Harcourt%2C%20Rivers">Port Harcourt</a>
+              <a class="chip" href="services.html?location=Obio-Akpor%2C%20Rivers">Obio-Akpor</a>
+              <a class="chip" href="services.html?location=Bonny%2C%20Rivers">Bonny</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Edo"><h3>Edo</h3></a>
+            <p class="muted">Edo State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Benin%20City%2C%20Edo">Benin City</a>
+              <a class="chip" href="services.html?location=Auchi%2C%20Edo">Auchi</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Delta"><h3>Delta</h3></a>
+            <p class="muted">Delta State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Asaba%2C%20Delta">Asaba</a>
+              <a class="chip" href="services.html?location=Warri%2C%20Delta">Warri</a>
+              <a class="chip" href="services.html?location=Sapele%2C%20Delta">Sapele</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Akwa%20Ibom"><h3>Akwa Ibom</h3></a>
+            <p class="muted">Akwa Ibom State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Uyo%2C%20Akwa%20Ibom">Uyo</a>
+              <a class="chip" href="services.html?location=Eket%2C%20Akwa%20Ibom">Eket</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Cross%20River"><h3>Cross River</h3></a>
+            <p class="muted">Cross River State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Calabar%2C%20Cross%20River">Calabar</a>
+              <a class="chip" href="services.html?location=Ikom%2C%20Cross%20River">Ikom</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Bayelsa"><h3>Bayelsa</h3></a>
+            <p class="muted">Bayelsa State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Yenagoa%2C%20Bayelsa">Yenagoa</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="zone-head">
+          <h2>North Central + FCT</h2>
+          <p class="muted">Abuja and the Middle Belt</p>
+        </div>
+        <div class="grid-4">
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=FCT%20(Abuja)"><h3>FCT Abuja</h3></a>
+            <p class="muted">Federal Capital Territory</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Wuse%2C%20Abuja">Wuse</a>
+              <a class="chip" href="services.html?location=Garki%2C%20Abuja">Garki</a>
+              <a class="chip" href="services.html?location=Maitama%2C%20Abuja">Maitama</a>
+              <a class="chip" href="services.html?location=Gwarinpa%2C%20Abuja">Gwarinpa</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Kwara"><h3>Kwara</h3></a>
+            <p class="muted">Kwara State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Ilorin%2C%20Kwara">Ilorin</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Kogi"><h3>Kogi</h3></a>
+            <p class="muted">Kogi State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Lokoja%2C%20Kogi">Lokoja</a>
+              <a class="chip" href="services.html?location=Okene%2C%20Kogi">Okene</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Niger"><h3>Niger</h3></a>
+            <p class="muted">Niger State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Minna%2C%20Niger">Minna</a>
+              <a class="chip" href="services.html?location=Bida%2C%20Niger">Bida</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Benue"><h3>Benue</h3></a>
+            <p class="muted">Benue State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Makurdi%2C%20Benue">Makurdi</a>
+              <a class="chip" href="services.html?location=Gboko%2C%20Benue">Gboko</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Plateau"><h3>Plateau</h3></a>
+            <p class="muted">Plateau State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Jos%2C%20Plateau">Jos</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Nasarawa"><h3>Nasarawa</h3></a>
+            <p class="muted">Nasarawa State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Lafia%2C%20Nasarawa">Lafia</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="zone-head">
+          <h2>North West</h2>
+          <p class="muted">Jigawa · Kaduna · Kano · Katsina · Kebbi · Sokoto · Zamfara</p>
+        </div>
+        <div class="grid-4">
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Kano"><h3>Kano</h3></a>
+            <p class="muted">Kano State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Kano%2C%20Kano">Kano</a>
+              <a class="chip" href="services.html?location=Nassarawa%2C%20Kano">Nassarawa</a>
+              <a class="chip" href="services.html?location=Tarauni%2C%20Kano">Tarauni</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Kaduna"><h3>Kaduna</h3></a>
+            <p class="muted">Kaduna State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Kaduna%2C%20Kaduna">Kaduna</a>
+              <a class="chip" href="services.html?location=Zaria%2C%20Kaduna">Zaria</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Katsina"><h3>Katsina</h3></a>
+            <p class="muted">Katsina State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Katsina%2C%20Katsina">Katsina</a>
+              <a class="chip" href="services.html?location=Daura%2C%20Katsina">Daura</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Sokoto"><h3>Sokoto</h3></a>
+            <p class="muted">Sokoto State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Sokoto%2C%20Sokoto">Sokoto</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Kebbi"><h3>Kebbi</h3></a>
+            <p class="muted">Kebbi State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Birnin%20Kebbi%2C%20Kebbi">Birnin Kebbi</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Jigawa"><h3>Jigawa</h3></a>
+            <p class="muted">Jigawa State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Dutse%2C%20Jigawa">Dutse</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Zamfara"><h3>Zamfara</h3></a>
+            <p class="muted">Zamfara State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Gusau%2C%20Zamfara">Gusau</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="zone-head">
+          <h2>North East</h2>
+          <p class="muted">Adamawa · Bauchi · Borno · Gombe · Taraba · Yobe</p>
+        </div>
+        <div class="grid-4">
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Borno"><h3>Borno</h3></a>
+            <p class="muted">Borno State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Maiduguri%2C%20Borno">Maiduguri</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Bauchi"><h3>Bauchi</h3></a>
+            <p class="muted">Bauchi State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Bauchi%2C%20Bauchi">Bauchi</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Adamawa"><h3>Adamawa</h3></a>
+            <p class="muted">Adamawa State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Yola%2C%20Adamawa">Yola</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Gombe"><h3>Gombe</h3></a>
+            <p class="muted">Gombe State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Gombe%2C%20Gombe">Gombe</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Taraba"><h3>Taraba</h3></a>
+            <p class="muted">Taraba State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Jalingo%2C%20Taraba">Jalingo</a>
+            </div>
+          </article>
+          <article class="city-card">
+            <a class="city-link" href="services.html?location=Yobe"><h3>Yobe</h3></a>
+            <p class="muted">Yobe State</p>
+            <div class="sub-areas">
+              <a class="chip" href="services.html?location=Damaturu%2C%20Yobe">Damaturu</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="notice" style="margin-top:2rem;">Cannot find your town on the chips? Type it in search anyway — Verify Hub is designed to work in every city and local government area in Nigeria.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><div class="brand-lockup"><img src="images/logo/logo.svg" width="32" height="32" alt="">Verify Hub</div><p>Find it. Verify it. Trust it.</p></div>
+        <div><h3>Explore</h3><ul class="footer-links"><li><a href="services.html">Find Services</a></li><li><a href="categories.html">Categories</a></li><li><a href="providers.html">Providers</a></li><li><a href="locations.html">Locations</a></li><li><a href="how-to-gain.html">How to Gain</a></li></ul></div>
+        <div><h3>For Providers</h3><ul class="footer-links"><li><a href="become-provider.html">Become a Provider</a></li><li><a href="login.html">Provider Login</a></li><li><a href="how-it-works.html">How It Works</a></li></ul></div>
+        <div><h3>Company</h3><ul class="footer-links"><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul></div>
+        <div><h3>Social</h3><div class="socials"><a class="icon-social" href="#" aria-label="Instagram">IG</a><a class="icon-social" href="#" aria-label="X">X</a></div></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Verify Hub. Demo prototype.</span></div>
+    </div>
+  </footer>
+  <script src="js/nigeria-states.js"></script>
+</body>
+</html>

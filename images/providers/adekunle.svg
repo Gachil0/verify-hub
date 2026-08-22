@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Portrait of Adekunle, electrician">
+  <rect width="160" height="160" rx="28" fill="#163A66"/>
+  <circle cx="80" cy="62" r="28" fill="#E8C4A8"/>
+  <path d="M48 62c2-28 18-40 32-40s30 12 32 40c-8 6-20 10-32 10s-24-4-32-10z" fill="#2A1A12"/>
+  <rect x="44" y="108" width="72" height="52" rx="16" fill="#F4F6F9"/>
+  <path d="M58 108c8 14 36 14 44 0" fill="#163A66"/>
+  <circle cx="70" cy="60" r="3" fill="#1A1A1A"/>
+  <circle cx="90" cy="60" r="3" fill="#1A1A1A"/>
+  <path d="M74 72c4 4 8 4 12 0" fill="none" stroke="#8B5A3C" stroke-width="2" stroke-linecap="round"/>
+</svg>

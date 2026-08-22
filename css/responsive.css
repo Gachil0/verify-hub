@@ -1,0 +1,327 @@
+/* =============================================
+   Verify Hub — Responsive
+   320 / 375 / 768 / 1024 / 1440
+   ============================================= */
+
+@media (max-width: 1200px) {
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.3fr 1fr 1fr 1fr;
+  }
+
+  .footer-grid > :first-child {
+    grid-column: 1 / -1;
+  }
+
+  .nav-menu a {
+    padding: 0.4rem 0.55rem;
+    font-size: 0.8125rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .nav-toggle-label {
+    display: grid;
+    order: 3;
+  }
+
+  .nav-actions {
+    margin-left: auto;
+  }
+
+  .nav-menu {
+    display: none;
+    position: absolute;
+    top: var(--header-h);
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: var(--space-3);
+    background: var(--color-white);
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .nav-menu a {
+    padding: 0.85rem 1rem;
+  }
+
+  .nav-toggle:checked ~ .nav-menu {
+    display: flex;
+  }
+
+  .nav-toggle:checked + .nav-toggle-label .hamburger {
+    background: transparent;
+  }
+
+  .nav-toggle:checked + .nav-toggle-label .hamburger::before {
+    top: 0;
+    transform: rotate(45deg);
+  }
+
+  .nav-toggle:checked + .nav-toggle-label .hamburger::after {
+    top: 0;
+    transform: rotate(-45deg);
+  }
+
+  .hero-grid,
+  .grid-2,
+  .auth-shell,
+  .profile-layout,
+  .dash-grid,
+  .search-layout,
+  .dash-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-about {
+    grid-template-columns: 1fr;
+    max-width: 18.5rem;
+  }
+
+  .hero-problem {
+    max-width: 16rem;
+  }
+
+  .hero-visual {
+    min-height: 22rem;
+    max-width: 28rem;
+  }
+
+  .providers-grid,
+  .grid-3,
+  .steps,
+  .stats-row,
+  .trust-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .grid-4 {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .filters {
+    position: static;
+  }
+
+  .filters-toggle {
+    display: block;
+  }
+
+  .dash-side {
+    display: flex;
+    gap: 0.35rem;
+    overflow-x: auto;
+    padding: var(--space-3);
+  }
+
+  .dash-side p {
+    display: none;
+  }
+
+  .dash-side a {
+    white-space: nowrap;
+  }
+
+  .profile-header {
+    grid-template-columns: auto 1fr;
+  }
+
+  .profile-actions {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    min-width: 0;
+  }
+
+  .profile-actions .btn {
+    flex: 1;
+  }
+
+  .result-card {
+    grid-template-columns: auto 1fr;
+  }
+
+  .result-actions {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: center;
+    text-align: left;
+    min-width: 0;
+  }
+
+  .auth-visual {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .services-grid,
+  .providers-grid,
+  .results-stack,
+  .grid-3,
+  .grid-4,
+  .steps,
+  .stats-row,
+  .trust-grid,
+  .gallery,
+  .form-grid-2,
+  .footer-grid,
+  .problem-list {
+    grid-template-columns: 1fr;
+  }
+
+  .trust-item {
+    border-right: 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .trust-item:last-child {
+    border-bottom: 0;
+  }
+
+  .search-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding-top: calc(var(--header-h) + 0.5rem);
+  }
+
+  .hero-visual {
+    display: none;
+  }
+
+  .section {
+    padding: var(--space-8) 0;
+  }
+
+  .page-hero {
+    padding-top: calc(var(--header-h) + var(--space-7));
+  }
+
+  .nav-actions .btn-ghost {
+    display: none;
+  }
+
+  .float-card {
+    position: relative;
+    width: 100%;
+  }
+
+  .dash-main {
+    padding: var(--space-4);
+  }
+
+  .provider-card-actions {
+    flex-direction: column;
+  }
+
+  .sort-bar {
+    align-items: stretch;
+  }
+
+  .sort-pills {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --header-h: 4rem;
+  }
+
+  .container,
+  .container-wide {
+    width: min(100% - 1.25rem, var(--container));
+  }
+
+  h1 {
+    font-size: 1.85rem;
+  }
+
+  .btn-lg {
+    width: 100%;
+  }
+
+  .hero-ctas {
+    flex-direction: column;
+  }
+
+  .hero-ctas .btn {
+    width: 100%;
+  }
+
+  .profile-header {
+    grid-template-columns: 1fr;
+  }
+
+  .avatar-xl {
+    width: 5.5rem;
+    height: 5.5rem;
+    font-size: 1.4rem;
+  }
+
+  .stats-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .provider-card-top {
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 1440px) {
+  :root {
+    --container: 76rem;
+    --container-wide: 82rem;
+  }
+}
+
+/* Mobile-friendly filters using native details */
+.filters-mobile {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .filters-desktop {
+    display: none;
+  }
+
+  .filters-mobile {
+    display: block;
+    margin-bottom: var(--space-4);
+  }
+
+  .filters-mobile > summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.9rem 1rem;
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .filters-mobile > summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .filters-mobile[open] > summary {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
+  .filters-mobile .filters {
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-top: 0;
+  }
+}

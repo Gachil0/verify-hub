@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Dashboard — Verify Hub</title>
+  <meta name="description" content="Demo customer dashboard for Verify Hub.">
+  <link rel="icon" href="images/logo/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container-wide nav-wrap">
+      <a class="logo" href="index.html"><img src="images/logo/logo.svg" width="32" height="32" alt=""><span>Verify Hub<small>Nigeria</small></span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu"><span class="hamburger"></span></label>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Find Services</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="how-to-gain.html">How to Gain</a></li>
+        <li><a href="become-provider.html">Become a Provider</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-sm" href="index.html">Log out</a>
+        <a class="btn btn-primary btn-sm" href="dashboard.html">Adaeze</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="dash-shell">
+    <aside class="dash-side" aria-label="Dashboard navigation">
+      <p>Account</p>
+      <a class="is-active" href="dashboard.html">Overview</a>
+      <a href="services.html">Search services</a>
+      <a href="dashboard.html">Requests</a>
+      <a href="dashboard.html">Saved providers</a>
+      <a href="dashboard.html">Reviews</a>
+      <a href="index.html">Back to site</a>
+    </aside>
+
+    <main id="main" class="dash-main">
+      <header class="dash-welcome">
+        <h1>Welcome back, Adaeze</h1>
+        <p class="muted" style="margin:0;">Here’s a snapshot of your Verify Hub activity. All figures are demo data.</p>
+      </header>
+
+      <form class="search-panel" action="services.html" method="get" style="margin-bottom:1.75rem;">
+        <div class="field field-service">
+          <label class="visually-hidden" for="q">Search services</label>
+          <input class="input" id="q" name="q" type="search" placeholder="Search services">
+        </div>
+        <div class="field field-location">
+          <label class="visually-hidden" for="loc">State</label>
+          <select class="select" id="loc" name="location" data-nigeria-states data-placeholder="All Nigeria"></select>
+        </div>
+        <button class="btn btn-accent" type="submit">Search</button>
+      </form>
+
+      <div class="stats-row">
+        <article class="stat-card"><p class="label">Open requests</p><p class="value">3</p><p class="delta">1 awaiting reply</p></article>
+        <article class="stat-card"><p class="label">Saved providers</p><p class="value">6</p><p class="delta">2 newly verified</p></article>
+        <article class="stat-card"><p class="label">Reviews written</p><p class="value">4</p><p class="delta">Last review 12 Jul</p></article>
+        <article class="stat-card"><p class="label">States used</p><p class="value">4</p><p class="delta">Lagos · FCT · Rivers · Enugu</p></article>
+      </div>
+
+      <div class="dash-grid">
+        <article class="panel" style="margin:0;">
+          <h2>Recent service requests</h2>
+          <div class="dash-item">
+            <div class="avatar avatar-sm av-1">AE</div>
+            <div class="grow"><h3>House wiring quote</h3><p>Adekunle Electrical · Lekki · Sent 14 Aug</p></div>
+            <span class="badge badge-info">Awaiting reply</span>
+          </div>
+          <div class="dash-item">
+            <div class="avatar avatar-sm av-2">CB</div>
+            <div class="grow"><h3>AC servicing</h3><p>CoolBreeze · Kaduna · Completed 2 Aug</p></div>
+            <span class="badge badge-verified">Completed</span>
+          </div>
+          <div class="dash-item">
+            <div class="avatar avatar-sm av-3">PF</div>
+            <div class="grow"><h3>Brake inspection</h3><p>PrimeFix Auto Care · Port Harcourt · 28 Jul</p></div>
+            <span class="badge badge-warn">Scheduled</span>
+          </div>
+        </article>
+
+        <article class="panel" style="margin:0;">
+          <h2>Saved providers</h2>
+          <div class="dash-item">
+            <div class="avatar avatar-sm"><img src="images/providers/adekunle.svg" alt=""></div>
+            <div class="grow"><h3>Adekunle Electrical</h3><p>4.9 ★ · Lekki</p></div>
+            <a class="btn btn-sm btn-secondary" href="provider-profile.html?id=featured-adekunle">View</a>
+          </div>
+          <div class="dash-item">
+            <div class="avatar avatar-sm"><img src="images/providers/sparklenest.svg" alt=""></div>
+            <div class="grow"><h3>SparkleNest Cleaning</h3><p>4.9 ★ · Abuja</p></div>
+            <a class="btn btn-sm btn-secondary" href="provider-profile.html?id=featured-sparklenest">View</a>
+          </div>
+          <div class="dash-item">
+            <div class="avatar avatar-sm"><img src="images/providers/heritage.svg" alt=""></div>
+            <div class="grow"><h3>Heritage Catering</h3><p>4.9 ★ · Kano</p></div>
+            <a class="btn btn-sm btn-secondary" href="provider-profile.html?id=featured-heritage">View</a>
+          </div>
+        </article>
+
+        <article class="panel" style="margin:0;">
+          <h2>Recent reviews</h2>
+          <div class="dash-item">
+            <div class="grow"><h3>CoolBreeze AC Services</h3><p class="stars" style="margin:0.2rem 0;">★★★★★</p><p>Prompt servicing in Kaduna. Unit is quieter now.</p></div>
+            <time class="muted">2 Aug</time>
+          </div>
+          <div class="dash-item">
+            <div class="grow"><h3>PrimeFix Auto Care</h3><p class="stars" style="margin:0.2rem 0;">★★★★☆</p><p>Honest diagnosis. Waited a day for a part.</p></div>
+            <time class="muted">11 Jul</time>
+          </div>
+        </article>
+
+        <article class="panel" style="margin:0;">
+          <h2>Recommended for you</h2>
+          <div class="dash-item">
+            <div class="avatar avatar-sm"><img src="images/providers/coolbreeze.svg" alt=""></div>
+            <div class="grow"><h3>CoolBreeze AC Services</h3><p>Based on your Kaduna request</p></div>
+            <a class="btn btn-sm btn-primary" href="provider-profile.html?id=featured-coolbreeze">View</a>
+          </div>
+          <div class="dash-item">
+            <div class="avatar avatar-sm av-5">NS</div>
+            <div class="grow"><h3>Nneka Spark Electrical</h3><p>Highly reviewed in Enugu</p></div>
+            <a class="btn btn-sm btn-primary" href="provider-profile.html?id=enugu-electrical-0">View</a>
+          </div>
+        </article>
+      </div>
+    </main>
+  </div>
+  <script src="js/nigeria-states.js"></script>
+</body>
+</html>

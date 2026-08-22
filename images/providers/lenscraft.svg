@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Portrait of LensCraft photographer">
+  <rect width="160" height="160" rx="28" fill="#5B21B6"/>
+  <circle cx="80" cy="63" r="28" fill="#E0B090"/>
+  <path d="M49 58c6-24 18-34 31-34 14 0 26 10 31 34-9 6-20 9-31 9s-22-3-31-9z" fill="#3B2416"/>
+  <rect x="42" y="110" width="76" height="50" rx="16" fill="#F3EEFC"/>
+  <circle cx="70" cy="61" r="3" fill="#1A1A1A"/>
+  <circle cx="90" cy="61" r="3" fill="#1A1A1A"/>
+  <rect x="98" y="70" width="22" height="14" rx="4" fill="#111827"/>
+  <circle cx="109" cy="77" r="5" fill="#94A3B8"/>
+</svg>

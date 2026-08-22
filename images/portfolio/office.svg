@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Office electrical fit-out in Victoria Island">
+  <rect width="400" height="240" fill="#1E293B"/>
+  <rect x="20" y="40" width="170" height="160" rx="8" fill="#0F172A"/>
+  <rect x="210" y="40" width="170" height="160" rx="8" fill="#0F172A"/>
+  <rect x="40" y="60" width="130" height="80" fill="#38BDF8" opacity=".25"/>
+  <rect x="230" y="60" width="130" height="80" fill="#FBBF24" opacity=".2"/>
+  <rect x="50" y="160" width="50" height="20" rx="4" fill="#12A36A"/>
+  <rect x="240" y="160" width="50" height="20" rx="4" fill="#12A36A"/>
+</svg>

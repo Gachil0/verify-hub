@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard — Verify Hub</title>
+  <meta name="description" content="Demo admin dashboard for managing Verify Hub.">
+  <link rel="icon" href="images/logo/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container-wide nav-wrap">
+      <a class="logo" href="index.html"><img src="images/logo/logo.svg" width="32" height="32" alt=""><span>Verify Hub<small>Nigeria</small></span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu"><span class="hamburger"></span></label>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Find Services</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="how-to-gain.html">How to Gain</a></li>
+        <li><a href="become-provider.html">Become a Provider</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-sm" href="index.html">Log out</a>
+        <a class="btn btn-primary btn-sm" href="admin-dashboard.html">Admin</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="dash-shell">
+    <aside class="dash-side">
+      <p>Operations</p>
+      <a class="is-active" href="admin-dashboard.html">Overview</a>
+      <a href="admin-dashboard.html">Providers</a>
+      <a href="admin-dashboard.html">Verification</a>
+      <a href="admin-dashboard.html">Requests</a>
+      <a href="admin-dashboard.html">Reports</a>
+      <a href="index.html">Back to site</a>
+    </aside>
+
+    <main id="main" class="dash-main">
+      <header class="dash-welcome">
+        <h1>Admin overview</h1>
+        <p class="muted" style="margin:0;">Static operations view. Buttons do not change data.</p>
+      </header>
+
+      <div class="stats-row">
+        <article class="stat-card"><p class="label">Total users</p><p class="value">20,482</p><p class="delta">Demo</p></article>
+        <article class="stat-card"><p class="label">Total providers</p><p class="value">5,214</p><p class="delta">Demo</p></article>
+        <article class="stat-card"><p class="label">Verified providers</p><p class="value">3,108</p><p class="delta">59% of listed</p></article>
+        <article class="stat-card"><p class="label">Pending verification</p><p class="value">86</p><p class="delta is-warn">Needs review</p></article>
+      </div>
+      <div class="stats-row" style="grid-template-columns:1fr 1fr;">
+        <article class="stat-card"><p class="label">Service requests</p><p class="value">1,246</p><p class="delta">This month · demo</p></article>
+        <article class="stat-card"><p class="label">Reports</p><p class="value">17</p><p class="delta is-warn">Open flags</p></article>
+      </div>
+
+      <article class="panel">
+        <h2>Recent providers</h2>
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Provider</th>
+                <th>Category</th>
+                <th>Location</th>
+                <th>Verification</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><div class="table-person"><span class="avatar avatar-sm av-1">AE</span> Adekunle Electrical</div></td>
+                <td>Electrical</td>
+                <td>Lekki, Lagos</td>
+                <td><span class="badge vh-verified">Verified</span></td>
+                <td><span class="badge badge-verified">Active</span></td>
+                <td><a class="btn btn-sm btn-secondary" href="provider-profile.html?id=featured-adekunle">View</a></td>
+              </tr>
+              <tr>
+                <td><div class="table-person"><span class="avatar avatar-sm av-2">CB</span> CoolBreeze AC</div></td>
+                <td>AC Repair</td>
+                <td>Kaduna, Kaduna</td>
+                <td><span class="badge vh-verified">Verified</span></td>
+                <td><span class="badge badge-verified">Active</span></td>
+                <td><a class="btn btn-sm btn-secondary" href="provider-profile.html?id=featured-coolbreeze">View</a></td>
+              </tr>
+              <tr>
+                <td><div class="table-person"><span class="avatar avatar-sm av-5">NS</span> Nneka Spark</div></td>
+                <td>Electrical</td>
+                <td>Enugu, Enugu</td>
+                <td><span class="badge badge-warn">Pending</span></td>
+                <td><span class="badge badge-info">Review</span></td>
+                <td><button class="btn btn-sm btn-primary" type="button">Review</button></td>
+              </tr>
+              <tr>
+                <td><div class="table-person"><span class="avatar avatar-sm av-3">PF</span> PrimeFix Auto Care</div></td>
+                <td>Mechanics</td>
+                <td>Port Harcourt, Rivers</td>
+                <td><span class="badge vh-verified">Verified</span></td>
+                <td><span class="badge badge-verified">Active</span></td>
+                <td><a class="btn btn-sm btn-secondary" href="provider-profile.html?id=featured-primefix">View</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="panel">
+        <h2>Verification requests</h2>
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Provider</th>
+                <th>Submitted</th>
+                <th>Category</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Nneka Spark Electrical</td>
+                <td>16 Aug 2026</td>
+                <td>Electrical</td>
+                <td><span class="badge badge-warn">In review</span></td>
+                <td><button class="btn btn-sm btn-accent" type="button">Approve</button> <button class="btn btn-sm btn-secondary" type="button">Request info</button></td>
+              </tr>
+              <tr>
+                <td>BrightWall Painters</td>
+                <td>15 Aug 2026</td>
+                <td>Painting</td>
+                <td><span class="badge badge-info">Documents in</span></td>
+                <td><button class="btn btn-sm btn-accent" type="button">Approve</button> <button class="btn btn-sm btn-secondary" type="button">Request info</button></td>
+              </tr>
+              <tr>
+                <td>PhoneFix Hub Kano</td>
+                <td>14 Aug 2026</td>
+                <td>Phone Repair</td>
+                <td><span class="badge badge-danger">Flagged</span></td>
+                <td><button class="btn btn-sm btn-danger" type="button">Open report</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+    </main>
+  </div>
+</body>
+</html>

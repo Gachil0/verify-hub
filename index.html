@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verify Hub — Find it. Verify it. Trust it.</title>
+  <meta name="description" content="Discover reliable service providers across Nigeria and make better-informed hiring decisions with Verify Hub.">
+  <link rel="icon" href="images/logo/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container-wide nav-wrap">
+      <a class="logo" href="index.html">
+        <img src="images/logo/logo.svg" width="32" height="32" alt="">
+        <span>Verify Hub<small>Nigeria</small></span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu"><span class="hamburger"></span></label>
+      <ul class="nav-menu">
+        <li><a class="is-active" href="index.html">Home</a></li>
+        <li><a href="services.html">Find Services</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="how-to-gain.html">How to Gain</a></li>
+        <li><a href="become-provider.html">Become a Provider</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-sm" href="login.html">Login</a>
+        <a class="btn btn-primary btn-sm" href="signup.html">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container-wide">
+        <p class="kicker" style="color:#7dcea0;">Nigeria-wide services marketplace</p>
+        <h1>Find it. Verify it. Trust it.</h1>
+        <p class="about-intro"><strong>Verify Hub</strong> is a central platform where users can <strong>check, confirm, and validate information, or service providers</strong> before using them.</p>
+
+        <div class="hero-about">
+          <article class="vision-card">
+            <h2>Vision of Verify Hub</h2>
+            <p>To become a trusted platform that makes it easy for people to discover, verify, and confidently choose reliable services and service providers.</p>
+          </article>
+
+          <article class="panel hero-problem">
+            <h2>Problem Verify Hub Solves</h2>
+            <p>Verify Hub solves the problem of <strong>finding trustworthy and reliable service providers</strong>. People often struggle with fake profiles, poor-quality services, unclear information, and difficulty knowing who to trust.</p>
+            <h3>Verify Hub helps users:</h3>
+            <ul class="help-list">
+              <li>Find available service providers easily.</li>
+              <li>Verify provider information and credibility.</li>
+              <li>Reduce the risk of scams and unreliable services.</li>
+              <li>Make better and safer decisions when choosing a service.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="hero-grid">
+        <div>
+          <form class="search-panel hero-search" action="services.html" method="get">
+            <div class="field field-service">
+              <label class="visually-hidden" for="q">What service do you need?</label>
+              <input class="input" id="q" name="q" type="search" placeholder="Job category, e.g. Cleaning" list="ng-services">
+            </div>
+            <div class="field field-person">
+              <label class="visually-hidden" for="who">Someone you know</label>
+              <input class="input" id="who" name="who" type="search" placeholder="Someone you know (name)">
+            </div>
+            <div class="field field-location">
+              <label class="visually-hidden" for="loc">Where do you need it?</label>
+              <select class="select" id="loc" name="location" data-nigeria-states data-placeholder="All 36 states + FCT"></select>
+            </div>
+            <button class="btn btn-accent btn-lg" type="submit">Find a Service</button>
+          </form>
+          <datalist id="ng-services">
+            <option value="Plumbing"></option>
+            <option value="Electrical"></option>
+            <option value="Mechanics"></option>
+            <option value="Peugeot"></option>
+            <option value="Cleaning"></option>
+            <option value="AC Repair"></option>
+            <option value="Generator Repair"></option>
+            <option value="Catering"></option>
+            <option value="Painting"></option>
+            <option value="Carpentry"></option>
+            <option value="Photography"></option>
+            <option value="Beauty Services"></option>
+          </datalist>
+
+          <div class="hero-ctas">
+            <a class="btn btn-outline" href="become-provider.html">Become a Provider</a>
+            <a class="btn btn-outline" href="how-it-works.html">See how it works</a>
+            <a class="btn btn-outline" href="how-to-gain.html">How to gain</a>
+          </div>
+          <p class="hero-note">Works nationwide — <a href="locations.html">browse all 36 states and the FCT</a></p>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <article class="float-card float-badge">
+            <span class="badge vh-verified">Verify Hub Verified</span>
+          </article>
+          <article class="float-card float-main">
+            <div style="display:flex;gap:1rem;align-items:center;">
+              <div class="avatar avatar-lg"><img src="images/providers/adekunle.svg" alt=""></div>
+              <div>
+                <h3 style="margin:0;">Adekunle Electrical</h3>
+                <p class="muted" style="margin:0;font-size:0.85rem;">Electrician · Lekki, Lagos</p>
+                <p class="rating-line" style="margin:0.35rem 0 0;"><span class="stars">★★★★★</span> 4.9 <span class="count">127 reviews</span></p>
+              </div>
+            </div>
+            <div class="verify-row" style="margin-top:1rem;">
+              <span class="badge badge-verified badge-check">Identity</span>
+              <span class="badge badge-verified badge-check">Phone</span>
+              <span class="badge badge-info badge-check">Business</span>
+            </div>
+            <p class="muted" style="margin:1rem 0 0;font-size:0.88rem;">House wiring, installations and repairs. From ₦10,000.</p>
+          </article>
+          <article class="float-card float-mini">
+            <p class="muted" style="margin:0;font-size:0.75rem;font-weight:700;">CUSTOMER NOTE</p>
+            <p style="margin:0.4rem 0 0;font-size:0.88rem;font-weight:650;">“Showed up on time, explained the work, and left the space clean.”</p>
+            <p class="muted" style="margin:0.4rem 0 0;font-size:0.8rem;">Tolu A. · Lekki Phase 1</p>
+          </article>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-bar">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-item"><strong>5,000+</strong><span>Service Providers</span></div>
+          <div class="trust-item"><strong>20,000+</strong><span>Customers</span></div>
+          <div class="trust-item"><strong>15,000+</strong><span>Reviews</span></div>
+          <div class="trust-item"><strong>36 + FCT</strong><span>States covered</span></div>
+        </div>
+        <p class="demo-caption">Demo statistics for this prototype — replace with live figures later.</p>
+      </div>
+    </section>
+
+    <section class="section" id="popular-services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Browse by trade</p>
+            <h2>Popular Services</h2>
+            <p class="muted">Find professionals for the jobs Nigerians hire most often — in every state, not only Lagos.</p>
+          </div>
+          <a class="btn btn-secondary" href="categories.html">View all categories</a>
+        </div>
+
+        <div class="services-grid">
+          <a class="service-card" href="services.html?q=Plumbing">
+            <span class="service-icon icon-plum">P</span>
+            <h3>Plumbing</h3>
+            <p>Leaks, installations, soakaway, and water systems for homes and businesses.</p>
+            <div class="service-meta"><span>420 providers</span><span class="link-arrow">Explore →</span></div>
+          </a>
+          <a class="service-card" href="services.html?q=Electrical">
+            <span class="service-icon icon-elec">E</span>
+            <h3>Electrical</h3>
+            <p>Wiring, lighting, panels, and safe electrical repairs by experienced electricians.</p>
+            <div class="service-meta"><span>510 providers</span><span class="link-arrow">Explore →</span></div>
+          </a>
+          <a class="service-card" href="services.html?q=Mechanics">
+            <span class="service-icon icon-mech">M</span>
+            <h3>Mechanics</h3>
+            <p>Engine diagnostics, servicing, and roadside support for cars and commercial vehicles.</p>
+            <div class="service-meta"><span>380 providers</span><span class="link-arrow">Explore →</span></div>
+          </a>
+          <a class="service-card" href="services.html?q=Peugeot">
+            <span class="service-icon icon-cars">Pg</span>
+            <h3>Peugeot</h3>
+            <p>DPAN Peugeot people for new, used, and tokunbo 301, 308, 508 and more.</p>
+            <div class="service-meta"><span>260 providers</span><span class="link-arrow">Explore →</span></div>
+          </a>
+          <a class="service-card" href="services.html?q=Cleaning">
+            <span class="service-icon icon-clean">C</span>
+            <h3>Cleaning</h3>
+            <p>Home, office, and deep-cleaning teams with reviewed customer feedback.</p>
+            <div class="service-meta"><span>640 providers</span><span class="link-arrow">Explore →</span></div>
+          </a>
+          <a class="service-card" href="services.html?q=AC%20Repair">
+            <span class="service-icon icon-ac">A</span>
+            <h3>AC Repair</h3>
+            <p>Installation, gas refill, servicing, and cooling repairs for split and central units.</p>
+            <div class="service-meta"><span>290 providers</span><span class="link-arrow">Explore →</span></div>
+          </a>
+          <a class="service-card" href="services.html?q=Generator%20Repair">
+            <span class="service-icon icon-gen">G</span>
+            <h3>Generator Repair</h3>
+            <p>Servicing, winding, and maintenance for home and industrial generators.</p>
+            <div class="service-meta"><span>210 providers</span><span class="link-arrow">Explore →</span></div>
+          </a>
+          <a class="service-card" href="services.html?q=Phone%20Repair">
+            <span class="service-icon icon-phone">Ph</span>
+            <h3>Phone Repair</h3>
+            <p>Screen, battery, and software repairs for phones, tablets, and computers.</p>
+            <div class="service-meta"><span>330 providers</span><span class="link-arrow">Explore →</span></div>
+          </a>
+          <a class="service-card" href="services.html?q=Catering">
+            <span class="service-icon icon-cater">Ca</span>
+            <h3>Catering</h3>
+            <p>Event menus, small chops, and professional cooks for gatherings of any size.</p>
+            <div class="service-meta"><span>275 providers</span><span class="link-arrow">Explore →</span></div>
+          </a>
+          <a class="service-card" href="services.html?q=Painting">
+            <span class="service-icon icon-paint">Pa</span>
+            <h3>Painting</h3>
+            <p>Interior and exterior painting, finishing, and property refresh work.</p>
+            <div class="service-meta"><span>190 providers</span><span class="link-arrow">Explore →</span></div>
+          </a>
+          <a class="service-card" href="services.html?q=Carpentry">
+            <span class="service-icon icon-carp">Cr</span>
+            <h3>Carpentry</h3>
+            <p>Furniture, fittings, doors, and custom woodwork for homes and offices.</p>
+            <div class="service-meta"><span>165 providers</span><span class="link-arrow">Explore →</span></div>
+          </a>
+          <a class="service-card" href="services.html?q=Photography">
+            <span class="service-icon icon-photo">Ph</span>
+            <h3>Photography</h3>
+            <p>Portraits, events, and commercial shoots with reviewed portfolios.</p>
+            <div class="service-meta"><span>240 providers</span><span class="link-arrow">Explore →</span></div>
+          </a>
+          <a class="service-card" href="services.html?q=Beauty%20Services">
+            <span class="service-icon icon-beauty">B</span>
+            <h3>Beauty Services</h3>
+            <p>Makeup, hair, nails, and mobile beauty professionals for everyday and events.</p>
+            <div class="service-meta"><span>410 providers</span><span class="link-arrow">Explore →</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Simple by design</p>
+            <h2>How Verify Hub Works</h2>
+            <p class="muted">Three steps that help you hire with more context — not guesswork.</p>
+          </div>
+          <a class="btn btn-secondary" href="how-it-works.html">Learn more</a>
+        </div>
+        <div class="steps">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3>Find it</h3>
+            <p>Search for the service you need and discover providers in your city or state — all 36 states and the FCT, not only Lagos.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3>Verify it</h3>
+            <p>Review provider information, verification badges, ratings, reviews, experience, and portfolio before you reach out.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3>Trust it</h3>
+            <p>Choose the provider that best fits your needs. Verification helps you decide — it does not guarantee the job.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-to-gain">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">For customers</p>
+            <h2>How to gain</h2>
+            <p class="muted">The problem is not finding a number. The problem is losing money on the wrong hire. Here is how Verify Hub helps you keep more of yours.</p>
+          </div>
+          <a class="btn btn-secondary" href="how-to-gain.html">See the full guide</a>
+        </div>
+
+        <article class="problem-card">
+          <p class="kicker">The problem it solves</p>
+          <h3>Hiring in the dark is how people lose naira</h3>
+          <p>A WhatsApp contact, a roadside stall, or a neighbour’s cousin rarely tells you the starting price, the track record, or whether the person is who they say they are. That guesswork is expensive.</p>
+          <ul class="problem-list">
+            <li>Overpaying because you cannot compare starting prices</li>
+            <li>Paying twice when the first job is unfinished or poorly done</li>
+            <li>Handing cash to someone you cannot later find or review</li>
+            <li>Fixing the same leak, wiring, or engine a second time</li>
+          </ul>
+        </article>
+
+        <div class="grid-4">
+          <article class="step-card gain-card">
+            <span class="step-num">01</span>
+            <h3>Compare before you pay</h3>
+            <p>See starting prices side by side. You gain by not agreeing to the first number you hear.</p>
+          </article>
+          <article class="step-card gain-card">
+            <span class="step-num">02</span>
+            <h3>Avoid paying twice</h3>
+            <p>Reviews, ratings, and past jobs help you skip people who leave work unfinished — so you do not hire a second person to repair the first.</p>
+          </article>
+          <article class="step-card gain-card">
+            <span class="step-num">03</span>
+            <h3>Check before cash leaves</h3>
+            <p>Verification badges, experience, and portfolios give you context before you transfer money or open your door.</p>
+          </article>
+          <article class="step-card gain-card">
+            <span class="step-num">04</span>
+            <h3>Keep the difference</h3>
+            <p>One informed hire usually costs less than a cheap job that fails. You gain by spending once, on someone you can actually compare.</p>
+          </article>
+        </div>
+        <p class="notice notice-trust" style="margin-top:1.5rem;">
+          <span>This is how Verify Hub is designed to help you keep more of your money. It does not guarantee a lower price, a perfect job, or that you will never lose money on a hire.</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">People customers look at first</p>
+            <h2>Featured Verified Providers</h2>
+            <p class="muted">Demo profiles from cities across Nigeria. Real providers will replace this content later.</p>
+          </div>
+          <a class="btn btn-secondary" href="providers.html">See all providers</a>
+        </div>
+
+        <div class="providers-grid">
+          <article class="provider-card">
+            <div class="provider-card-top">
+              <div class="avatar avatar-md avatar-ring"><img src="images/providers/adekunle.svg" alt="Portrait of Adekunle Okafor"></div>
+              <div class="provider-info">
+                <h3>Adekunle Electrical Services</h3>
+                <p class="muted">Electrician · Lekki, Lagos</p>
+                <span class="badge vh-verified" style="margin-top:0.4rem;">Verify Hub Verified</span>
+              </div>
+            </div>
+            <div class="provider-stats">
+              <div><span>4.9 ★</span><small>127 reviews</small></div>
+              <div><span>8 yrs</span><small>Experience</small></div>
+              <div><span>₦10k</span><small>Starting from</small></div>
+            </div>
+            <p class="desc">Residential and commercial electrical work across Lekki, Ikoyi, VI and Ajah. Clear quotes and documented jobs.</p>
+            <div class="provider-card-actions">
+              <a class="btn btn-primary btn-sm" href="provider-profile.html?id=featured-adekunle">View Profile</a>
+              <a class="btn btn-secondary btn-sm" href="provider-profile.html?id=featured-adekunle#contact">Contact</a>
+            </div>
+          </article>
+
+          <article class="provider-card">
+            <div class="provider-card-top">
+              <div class="avatar avatar-md avatar-ring"><img src="images/providers/sparklenest.svg" alt="Portrait of SparkleNest cleaner"></div>
+              <div class="provider-info">
+                <h3>SparkleNest Cleaning</h3>
+                <p class="muted">Cleaning · Wuse, Abuja</p>
+                <span class="badge vh-verified" style="margin-top:0.4rem;">Verify Hub Verified</span>
+              </div>
+            </div>
+            <div class="provider-stats">
+              <div><span>4.9 ★</span><small>156 reviews</small></div>
+              <div><span>5 yrs</span><small>Experience</small></div>
+              <div><span>₦12k</span><small>Starting from</small></div>
+            </div>
+            <p class="desc">Home and office cleaning teams serving Wuse, Garki, Maitama and Gwarinpa.</p>
+            <div class="provider-card-actions">
+              <a class="btn btn-primary btn-sm" href="provider-profile.html?id=featured-sparklenest">View Profile</a>
+              <a class="btn btn-secondary btn-sm" href="provider-profile.html?id=featured-sparklenest#contact">Contact</a>
+            </div>
+          </article>
+
+          <article class="provider-card">
+            <div class="provider-card-top">
+              <div class="avatar avatar-md avatar-ring"><img src="images/providers/primefix.svg" alt="Portrait of PrimeFix mechanic"></div>
+              <div class="provider-info">
+                <h3>PrimeFix Auto Care</h3>
+                <p class="muted">Mechanic · Trans Amadi, Port Harcourt</p>
+                <span class="badge vh-verified" style="margin-top:0.4rem;">Verify Hub Verified</span>
+              </div>
+            </div>
+            <div class="provider-stats">
+              <div><span>4.7 ★</span><small>83 reviews</small></div>
+              <div><span>10 yrs</span><small>Experience</small></div>
+              <div><span>₦8k</span><small>Starting from</small></div>
+            </div>
+            <p class="desc">Diagnostics, servicing, and honest repair estimates. Workshop in Port Harcourt with mobile call-out across Rivers.</p>
+            <div class="provider-card-actions">
+              <a class="btn btn-primary btn-sm" href="provider-profile.html?id=featured-primefix">View Profile</a>
+              <a class="btn btn-secondary btn-sm" href="provider-profile.html?id=featured-primefix#contact">Contact</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="kicker">What the badges mean</p>
+            <h2>A verification system you can actually read</h2>
+            <p class="muted">Badges show which checks a provider has completed on Verify Hub. They are not a government licence, certification, or a guarantee of service quality.</p>
+          </div>
+        </div>
+        <div class="grid-2">
+          <article class="verify-badge">
+            <span class="verify-mark">ID</span>
+            <div>
+              <h3>Identity Verified</h3>
+              <p>The provider has completed the platform’s identity verification process.</p>
+            </div>
+          </article>
+          <article class="verify-badge">
+            <span class="verify-mark">☎</span>
+            <div>
+              <h3>Phone Verified</h3>
+              <p>The provider’s phone number has been verified on Verify Hub.</p>
+            </div>
+          </article>
+          <article class="verify-badge">
+            <span class="verify-mark">Bz</span>
+            <div>
+              <h3>Business Verified</h3>
+              <p>Business information submitted to the platform has been reviewed.</p>
+            </div>
+          </article>
+          <article class="verify-badge">
+            <span class="verify-mark">Pr</span>
+            <div>
+              <h3>Professional Verified</h3>
+              <p>Relevant professional information or credentials have been reviewed by Verify Hub.</p>
+            </div>
+          </article>
+        </div>
+        <article class="verify-badge" style="margin-top:1.25rem;">
+          <span class="verify-mark verify-mark-strong">VH</span>
+          <div>
+            <h3>Verify Hub Verified</h3>
+            <p>A stronger badge for providers who have completed the applicable Verify Hub verification process. It helps you compare profiles with more context. It does not mean government approval, licensing, or guaranteed results.</p>
+          </div>
+        </article>
+        <p class="notice notice-trust" style="margin-top:1.5rem;">
+          <span>Verification on Verify Hub helps customers make more informed hiring decisions. It does not guarantee the quality, safety, or outcome of any service.</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2" style="align-items:center;">
+          <div>
+            <p class="kicker">For professionals</p>
+            <h2>Grow your business with Verify Hub</h2>
+            <p class="lead">Connect with customers looking for reliable professionals like you. Build a profile, show your work, and display the checks you have completed.</p>
+            <a class="btn btn-accent btn-lg" href="become-provider.html">Create Your Provider Profile</a>
+          </div>
+          <ul class="benefit-list">
+            <li><span class="mark">1</span><div><h3>Get discovered</h3><p>Appear in search when customers in your city or state need your trade — anywhere in Nigeria.</p></div></li>
+            <li><span class="mark">2</span><div><h3>Show your work</h3><p>Portfolio, reviews, and experience — in one professional page.</p></div></li>
+            <li><span class="mark">3</span><div><h3>Display verification</h3><p>Make completed checks easy for customers to understand.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-lockup">
+            <img src="images/logo/logo.svg" width="32" height="32" alt="">
+            Verify Hub
+          </div>
+          <p>Find it. Verify it. Trust it.</p>
+          <p>A Nigerian services marketplace for all 36 states and the FCT. Discover, compare, and connect with service providers — with clearer information.</p>
+          <div class="socials">
+            <a class="icon-social" href="#" aria-label="Instagram">IG</a>
+            <a class="icon-social" href="#" aria-label="X">X</a>
+            <a class="icon-social" href="#" aria-label="Facebook">FB</a>
+            <a class="icon-social" href="#" aria-label="LinkedIn">IN</a>
+          </div>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul class="footer-links">
+            <li><a href="services.html">Find Services</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="providers.html">Providers</a></li>
+            <li><a href="locations.html">Locations</a></li>
+            <li><a href="how-to-gain.html">How to Gain</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>For Providers</h3>
+          <ul class="footer-links">
+            <li><a href="become-provider.html">Become a Provider</a></li>
+            <li><a href="login.html">Provider Login</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="provider-dashboard.html">Provider Dashboard</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="terms.html">Terms</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Social</h3>
+          <ul class="footer-links">
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">X (Twitter)</a></li>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Verify Hub. Demo prototype. Not a live marketplace.</span>
+        <span><a href="dashboard.html">Customer dashboard</a> · <a href="admin-dashboard.html">Admin</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/nigeria-states.js"></script>
+  <script src="js/providers.js"></script>
+</body>
+</html>

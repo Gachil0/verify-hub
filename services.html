@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find Services — Verify Hub</title>
+  <meta name="description" content="Search and compare service providers across Nigeria on Verify Hub.">
+  <link rel="icon" href="images/logo/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container-wide nav-wrap">
+      <a class="logo" href="index.html"><img src="images/logo/logo.svg" width="32" height="32" alt=""><span>Verify Hub<small>Nigeria</small></span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu"><span class="hamburger"></span></label>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="is-active" href="services.html">Find Services</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="how-to-gain.html">How to Gain</a></li>
+        <li><a href="become-provider.html">Become a Provider</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-sm" href="login.html">Login</a>
+        <a class="btn btn-primary btn-sm" href="signup.html">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-hero">
+      <div class="container">
+        <p class="kicker">Provider search · all of Nigeria</p>
+        <h1>Find a trusted service provider</h1>
+        <p class="lead">Choose a job, then look up someone you know by name — or browse everyone in that category.</p>
+        <form class="search-panel search-panel-who" action="services.html" method="get" style="margin-top:1.5rem;">
+          <div class="field field-category">
+            <label class="visually-hidden" for="service">Job category</label>
+            <select class="select" id="service" name="q" data-nigeria-categories data-placeholder="All jobs / categories"></select>
+          </div>
+          <div class="field field-person">
+            <label class="visually-hidden" for="who">Someone you know</label>
+            <input class="input" id="who" name="who" type="search" placeholder="Someone you know (name)" value="">
+          </div>
+          <div class="field field-location">
+            <label class="visually-hidden" for="location">State</label>
+            <select class="select" id="location" name="location" data-nigeria-states data-placeholder="All Nigeria"></select>
+          </div>
+          <button class="btn btn-accent btn-lg" type="submit">Search</button>
+        </form>
+      </div>
+    </header>
+
+    <section class="section" style="padding-top:2rem;">
+      <div class="container">
+        <div class="search-layout">
+          <details class="filters-mobile">
+            <summary>Filters</summary>
+            <aside class="filters">
+              <div class="filter-group">
+                <h3>Someone you know</h3>
+                <label class="visually-hidden" for="m-who">Name</label>
+                <input class="input" id="m-who" name="who" type="search" placeholder="Type a name">
+              </div>
+              <div class="filter-group">
+                <h3>Job category</h3>
+                <div class="filter-list filter-list-scroll" data-nigeria-category-radios data-name="m-cat"></div>
+              </div>
+              <div class="filter-group">
+                <h3>State</h3>
+                <div class="filter-list filter-list-scroll" data-nigeria-state-radios data-name="m-loc"></div>
+              </div>
+              <div class="filter-group">
+                <h3>Verified providers</h3>
+                <label class="checkbox"><input type="checkbox" checked> Verify Hub Verified only</label>
+              </div>
+            </aside>
+          </details>
+
+          <aside class="filters filters-desktop" aria-label="Search filters">
+            <div class="filter-group">
+              <h3>Someone you know</h3>
+              <label class="visually-hidden" for="filter-who">Name</label>
+              <input class="input" id="filter-who" name="who" type="search" placeholder="Type a name">
+            </div>
+            <div class="filter-group">
+              <h3>Job category</h3>
+              <div class="filter-list filter-list-scroll" data-nigeria-category-radios data-name="cat"></div>
+            </div>
+            <div class="filter-group">
+              <h3>State</h3>
+              <div class="filter-list filter-list-scroll" data-nigeria-state-radios data-name="loc"></div>
+            </div>
+            <div class="filter-group">
+              <h3>Verified providers</h3>
+              <div class="filter-list">
+                <label class="checkbox"><input type="checkbox" checked> Verify Hub Verified</label>
+                <label class="checkbox"><input type="checkbox"> Identity Verified</label>
+                <label class="checkbox"><input type="checkbox"> Business Verified</label>
+                <label class="checkbox"><input type="checkbox"> Professional Verified</label>
+              </div>
+            </div>
+            <div class="filter-group">
+              <h3>Rating</h3>
+              <div class="filter-list">
+                <label class="radio"><input type="radio" name="rating" checked> 4.5 and above</label>
+                <label class="radio"><input type="radio" name="rating"> 4.0 and above</label>
+                <label class="radio"><input type="radio" name="rating"> Any rating</label>
+              </div>
+            </div>
+            <div class="filter-group">
+              <h3>Price range</h3>
+              <label class="visually-hidden" for="price">Maximum starting price</label>
+              <input id="price" type="range" min="5000" max="150000" value="80000">
+              <div class="range-row"><span>₦5,000</span><span>₦80,000</span></div>
+            </div>
+            <div class="filter-group">
+              <h3>Experience</h3>
+              <div class="filter-list">
+                <label class="checkbox"><input type="checkbox"> 3+ years</label>
+                <label class="checkbox"><input type="checkbox" checked> 5+ years</label>
+                <label class="checkbox"><input type="checkbox"> 10+ years</label>
+              </div>
+            </div>
+            <div class="filter-group">
+              <h3>Availability</h3>
+              <div class="filter-list">
+                <label class="checkbox"><input type="checkbox" checked> Available this week</label>
+                <label class="checkbox"><input type="checkbox"> Weekends</label>
+                <label class="checkbox"><input type="checkbox"> Emergency call-out</label>
+              </div>
+            </div>
+          </aside>
+
+          <div>
+            <div class="sort-bar">
+              <p class="muted" style="margin:0;">Showing demo providers in <strong id="result-place">all of Nigeria</strong></p>
+              <div class="sort-pills" role="group" aria-label="Sort results">
+                <a class="pill is-active" href="#">Recommended</a>
+                <a class="pill" href="#">Highest Rated</a>
+                <a class="pill" href="#">Most Reviewed</a>
+                <a class="pill" href="#">Recently Verified</a>
+              </div>
+            </div>
+
+            <p class="notice" id="no-state-results" hidden>No providers match this search. Try another category or choose All Nigeria.</p>
+            <div class="results-stack providers-grid" id="results-stack"></div>
+            <div class="load-more-wrap">
+              <button class="btn btn-secondary" id="load-more" type="button" hidden>Show more people</button>
+            </div>
+
+            <p class="notice notice-trust" style="margin-top:1.5rem;">Ratings and reviews are customer opinions. Verification badges show completed platform checks — they are not a guarantee of workmanship or safety.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-lockup"><img src="images/logo/logo.svg" width="32" height="32" alt="">Verify Hub</div>
+          <p>Find it. Verify it. Trust it.</p>
+          <div class="socials">
+            <a class="icon-social" href="#" aria-label="Instagram">IG</a>
+            <a class="icon-social" href="#" aria-label="X">X</a>
+            <a class="icon-social" href="#" aria-label="Facebook">FB</a>
+            <a class="icon-social" href="#" aria-label="LinkedIn">IN</a>
+          </div>
+        </div>
+        <div><h3>Explore</h3><ul class="footer-links"><li><a href="services.html">Find Services</a></li><li><a href="categories.html">Categories</a></li><li><a href="providers.html">Providers</a></li><li><a href="locations.html">Locations</a></li><li><a href="how-to-gain.html">How to Gain</a></li></ul></div>
+        <div><h3>For Providers</h3><ul class="footer-links"><li><a href="become-provider.html">Become a Provider</a></li><li><a href="login.html">Provider Login</a></li><li><a href="how-it-works.html">How It Works</a></li></ul></div>
+        <div><h3>Company</h3><ul class="footer-links"><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul></div>
+        <div><h3>Social</h3><ul class="footer-links"><li><a href="#">Instagram</a></li><li><a href="#">Facebook</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Verify Hub. Demo prototype.</span></div>
+    </div>
+  </footer>
+  <script src="js/nigeria-states.js"></script>
+  <script src="js/providers.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>

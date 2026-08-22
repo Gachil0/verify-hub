@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Portrait of CoolBreeze technician">
+  <rect width="160" height="160" rx="28" fill="#0D8A5A"/>
+  <circle cx="80" cy="64" r="28" fill="#C9956C"/>
+  <path d="M50 58c4-26 16-36 30-36 14 0 28 12 30 36-10 4-20 8-30 8s-20-4-30-8z" fill="#1A120C"/>
+  <rect x="42" y="110" width="76" height="50" rx="16" fill="#E7F6EF"/>
+  <circle cx="70" cy="62" r="3" fill="#1A1A1A"/>
+  <circle cx="90" cy="62" r="3" fill="#1A1A1A"/>
+  <path d="M74 74c4 3 8 3 12 0" fill="none" stroke="#6B3F24" stroke-width="2" stroke-linecap="round"/>
+</svg>

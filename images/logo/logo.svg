@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">Verify Hub</title>
+  <defs>
+    <linearGradient id="vhShield" x1="8" y1="2" x2="32" y2="38" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#163A66"/>
+      <stop offset="1" stop-color="#071428"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#vhShield)" d="M20 2.5c4.6 3.2 9.4 4.7 14.2 4.7.4 6.8-1.5 16.4-6.4 23.2C24.2 35.5 21.4 37.4 20 38.2c-1.4-.8-4.2-2.7-7.8-7.8-4.9-6.8-6.8-16.4-6.4-23.2C10.6 7.2 15.4 5.7 20 2.5Z"/>
+  <path fill="#12A36A" d="M20 5.2c3.8 2.6 7.8 3.8 11.8 3.8.3 5.6-1.2 13.4-5.2 19-2.8 3.9-5.1 5.5-6.6 6.2-1.5-.7-3.8-2.3-6.6-6.2-4-5.6-5.5-13.4-5.2-19 4 0 8-1.2 11.8-3.8Z"/>
+  <path fill="#fff" d="M17.6 22.8 13.9 19l-1.7 1.7 5.4 5.5 9.2-9.6-1.7-1.7z"/>
+</svg>

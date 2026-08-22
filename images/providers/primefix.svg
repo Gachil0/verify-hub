@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Portrait of PrimeFix mechanic">
+  <rect width="160" height="160" rx="28" fill="#7C4A1E"/>
+  <circle cx="80" cy="64" r="28" fill="#D2A074"/>
+  <path d="M46 70c6-32 20-42 34-42s28 10 34 42c-8 2-22 4-34 4s-26-2-34-4z" fill="#3B2414"/>
+  <rect x="40" y="110" width="80" height="50" rx="14" fill="#ECEFF4"/>
+  <path d="M52 110h56v18H52z" fill="#334155"/>
+  <circle cx="69" cy="62" r="3" fill="#1A1A1A"/>
+  <circle cx="91" cy="62" r="3" fill="#1A1A1A"/>
+  <path d="M73 75c5 4 10 4 14 0" fill="none" stroke="#7A4A2A" stroke-width="2" stroke-linecap="round"/>
+</svg>

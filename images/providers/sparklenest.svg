@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Portrait of SparkleNest cleaner">
+  <rect width="160" height="160" rx="28" fill="#0E7490"/>
+  <circle cx="80" cy="62" r="28" fill="#C47A4A"/>
+  <path d="M50 70c2-30 16-42 30-42s28 12 30 42c-6 8-18 12-30 12s-24-4-30-12z" fill="#1F130C"/>
+  <path d="M52 42c18-16 40-8 50 4-16-2-32 0-50-4z" fill="#111827"/>
+  <rect x="44" y="110" width="72" height="50" rx="16" fill="#E6F6FB"/>
+  <circle cx="70" cy="61" r="3" fill="#1A1A1A"/>
+  <circle cx="90" cy="61" r="3" fill="#1A1A1A"/>
+  <path d="M74 73c4 4 8 4 12 0" fill="none" stroke="#7A3F22" stroke-width="2" stroke-linecap="round"/>
+</svg>

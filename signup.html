@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up — Verify Hub</title>
+  <meta name="description" content="Create a Verify Hub account.">
+  <link rel="icon" href="images/logo/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container-wide nav-wrap">
+      <a class="logo" href="index.html"><img src="images/logo/logo.svg" width="32" height="32" alt=""><span>Verify Hub<small>Nigeria</small></span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu"><span class="hamburger"></span></label>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Find Services</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="how-to-gain.html">How to Gain</a></li>
+        <li><a href="become-provider.html">Become a Provider</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-sm" href="login.html">Login</a>
+        <a class="btn btn-primary btn-sm" href="signup.html">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="auth-shell">
+    <section class="auth-visual">
+      <p class="kicker" style="color:#7dcea0;">Nigeria-wide services marketplace</p>
+      <h1>Create your account</h1>
+      <p class="lead">Join as a customer or provider from any of Nigeria’s 36 states and the FCT — not only Lagos.</p>
+    </section>
+    <section class="auth-form">
+      <div class="auth-card">
+        <h2>Sign up</h2>
+        <p class="muted">Visual prototype — no account is created.</p>
+        <form class="form-grid" action="dashboard.html" method="get">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input class="input" id="name" name="name" type="text" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input class="input" id="email" name="email" type="email" autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input class="input" id="password" name="password" type="password" autocomplete="new-password">
+          </div>
+          <div class="field">
+            <span class="field-label">I am joining as</span>
+            <label class="radio"><input type="radio" name="role" checked> A customer</label>
+            <label class="radio"><input type="radio" name="role"> A service provider</label>
+          </div>
+          <button class="btn btn-accent btn-lg btn-block" type="submit">Create account</button>
+          <p>Already have an account? <a href="login.html">Login</a></p>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Portrait of Heritage Catering chef">
+  <rect width="160" height="160" rx="28" fill="#B91C1C"/>
+  <circle cx="80" cy="68" r="26" fill="#C9956C"/>
+  <path d="M58 38h44c4 0 8 8 8 14H50c0-6 4-14 8-14z" fill="#F8FAFC"/>
+  <rect x="62" y="24" width="36" height="18" rx="8" fill="#F8FAFC"/>
+  <rect x="40" y="112" width="80" height="48" rx="14" fill="#FDECEC"/>
+  <circle cx="70" cy="66" r="3" fill="#1A1A1A"/>
+  <circle cx="90" cy="66" r="3" fill="#1A1A1A"/>
+  <path d="M74 78c4 3 8 3 12 0" fill="none" stroke="#7A3F22" stroke-width="2" stroke-linecap="round"/>
+</svg>

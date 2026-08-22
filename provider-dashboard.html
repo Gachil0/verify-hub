@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Provider Dashboard — Verify Hub</title>
+  <meta name="description" content="Demo provider dashboard for Verify Hub.">
+  <link rel="icon" href="images/logo/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container-wide nav-wrap">
+      <a class="logo" href="index.html"><img src="images/logo/logo.svg" width="32" height="32" alt=""><span>Verify Hub<small>Nigeria</small></span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu"><span class="hamburger"></span></label>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Find Services</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="how-to-gain.html">How to Gain</a></li>
+        <li><a href="become-provider.html">Become a Provider</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-sm" href="index.html">Log out</a>
+        <a class="btn btn-primary btn-sm" href="provider-dashboard.html">Adekunle</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="dash-shell">
+    <aside class="dash-side">
+      <p>Provider</p>
+      <a class="is-active" href="provider-dashboard.html">Overview</a>
+      <a href="provider-profile.html?id=featured-adekunle">Public profile</a>
+      <a href="provider-dashboard.html">Inquiries</a>
+      <a href="provider-dashboard.html">Reviews</a>
+      <a href="provider-dashboard.html">Verification</a>
+      <a href="index.html">Back to site</a>
+    </aside>
+
+    <main id="main" class="dash-main">
+      <header class="dash-welcome">
+        <h1>Adekunle Electrical Services</h1>
+        <p class="muted" style="margin:0;">Provider dashboard · demo data for this prototype</p>
+      </header>
+
+      <div class="stats-row">
+        <article class="stat-card"><p class="label">Profile views</p><p class="value">248</p><p class="delta">+18 this week</p></article>
+        <article class="stat-card"><p class="label">New inquiries</p><p class="value">18</p><p class="delta">4 unread</p></article>
+        <article class="stat-card"><p class="label">Average rating</p><p class="value">4.8</p><p class="delta">Across 92 reviews</p></article>
+        <article class="stat-card"><p class="label">Reviews</p><p class="value">92</p><p class="delta">3 new this month</p></article>
+      </div>
+
+      <div class="dash-grid">
+        <article class="panel" style="margin:0;">
+          <h2>Profile completion</h2>
+          <p class="muted">85% complete</p>
+          <div class="progress" aria-hidden="true"><span style="width:85%"></span></div>
+          <div class="dash-item"><div class="grow"><h3>Add 2 more portfolio photos</h3><p>Customers compare work samples</p></div><span class="badge badge-warn">Todo</span></div>
+          <div class="dash-item"><div class="grow"><h3>Confirm weekend availability</h3><p>Helps search ranking in this demo</p></div><span class="badge badge-muted">Optional</span></div>
+        </article>
+
+        <article class="panel" style="margin:0;">
+          <h2>Verification status</h2>
+          <div class="verify-list">
+            <div class="verify-line"><span class="ok">✓</span> Identity Verified</div>
+            <div class="verify-line"><span class="ok">✓</span> Phone Verified</div>
+            <div class="verify-line"><span class="ok">✓</span> Business Verified</div>
+            <div class="verify-line"><span class="ok">✓</span> Professional Information Verified</div>
+          </div>
+          <p class="form-hint" style="margin-top:1rem;">Verify Hub Verified badge is active on your public profile.</p>
+        </article>
+
+        <article class="panel" style="margin:0;">
+          <h2>Customer inquiries</h2>
+          <div class="dash-item">
+            <div class="avatar avatar-sm av-4">TA</div>
+            <div class="grow"><h3>Tolu Adebayo</h3><p>House wiring — Lekki Phase 1</p></div>
+            <span class="badge badge-info">New</span>
+          </div>
+          <div class="dash-item">
+            <div class="avatar avatar-sm av-6">FB</div>
+            <div class="grow"><h3>Funke Balogun</h3><p>Lighting upgrade — Ikoyi</p></div>
+            <span class="badge badge-muted">Replied</span>
+          </div>
+          <div class="dash-item">
+            <div class="avatar avatar-sm av-2">CO</div>
+            <div class="grow"><h3>Chiamaka Okonkwo</h3><p>Follow-up on Ajah project</p></div>
+            <span class="badge badge-verified">Closed</span>
+          </div>
+        </article>
+
+        <article class="panel" style="margin:0;">
+          <h2>Recent requests</h2>
+          <div class="dash-item">
+            <div class="grow"><h3>Distribution board repair</h3><p>Victoria Island · 16 Aug</p></div>
+            <span class="badge badge-warn">Quote sent</span>
+          </div>
+          <div class="dash-item">
+            <div class="grow"><h3>Socket installation</h3><p>Ajah · 15 Aug</p></div>
+            <span class="badge badge-info">New</span>
+          </div>
+          <div class="dash-item">
+            <div class="grow"><h3>Office fit-out</h3><p>VI · 9 Aug</p></div>
+            <span class="badge badge-verified">Completed</span>
+          </div>
+        </article>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
